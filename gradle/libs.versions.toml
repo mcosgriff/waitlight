@@ -1,8 +1,8 @@
 [versions]
 # Built with Android Studio; keep AGP current via Studio's AGP Upgrade Assistant.
 agp = "9.5.3"
-kotlin = "2.4.21"
-ksp = "2.3.14"
+kotlin = "2.5.0"
+ksp = "2.3.15"
 coroutines = "1.11.0"
 serialization = "1.13.0"
 
@@ -12,7 +12,7 @@ lifecycle = "2.11.0"
 navigation3 = "1.2.0"
 compose-bom = "2026.09.00"
 
-hilt = "2.60.1"
+hilt = "2.61"
 
 ktor = "3.6.1"
 hilt-androidx = "1.4.0"
